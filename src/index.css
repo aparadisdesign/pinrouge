@@ -1,0 +1,125 @@
+/* Pin Rouge Design System */
+
+:root {
+  /* PRIMARY PALETTE — drawn from red pine wood */
+  --heartwood:    #8B3A2F;
+  --resin:        #A0522D;
+  --bark:         #5C3A2E;
+  --sapwood:      #D4A574;
+  --grain:        #C49A6C;
+
+  /* ACCENT */
+  --rouge:        #993527;
+  --rouge-deep:   #7D2118;
+  --rouge-display:#C24E3C;
+
+  /* NEUTRALS */
+  --parchment:    #F5EDE3;
+  --linen:        #EDE4D8;
+  --charcoal:     #2C2420;
+  --smoke:        #4A3F37;
+  --smoke-subtle: #6B5E54;
+  --ash:          #BDB1A6;
+  --ash-muted:    #9B8E82;
+
+  /* FUNCTIONAL */
+  --forest:       #3A5A40;
+  --copper:       #8E5A28;
+  --copper-display:#B87333;
+
+  /* SEMANTIC ALIASES (light theme default) */
+  --color-bg:         var(--parchment);
+  --color-bg-alt:     var(--linen);
+  --color-text:       var(--smoke);
+  --color-text-secondary: var(--smoke-subtle);
+  --color-heading:    var(--charcoal);
+  --color-accent:     var(--rouge);
+  --color-accent-hover: var(--rouge-deep);
+  --color-price:      var(--copper);
+  --color-badge:      var(--forest);
+
+  /* TYPOGRAPHY */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  /* SPACING */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* LAYOUT */
+  --max-width: 1200px;
+  --nav-height: 72px;
+
+  /* TRANSITIONS */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+}
+
+/* DARK THEME */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg:         var(--charcoal);
+    --color-bg-alt:     #352D27;
+    --color-text:       var(--ash);
+    --color-text-secondary: var(--ash-muted);
+    --color-heading:    var(--parchment);
+    --color-accent:     var(--rouge);
+    --color-accent-hover: var(--rouge-deep);
+    --color-price:      var(--copper-display);
+    --color-badge:      rgba(58, 90, 64, 0.8);
+  }
+}
+
+/* BASE RESET */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  color: var(--color-heading);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
