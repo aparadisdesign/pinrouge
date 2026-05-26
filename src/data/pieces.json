@@ -4,70 +4,118 @@
     "name": "Rivière Coffee Table",
     "category": "coffee-table",
     "price": 1450,
-    "description": "Live-edge red pine with hand-rubbed oil finish. Each table is unique to the slab it was born from.",
-    "details": "The Rivière is our signature coffee table — a single slab of red pine, shaped by hand and finished with a natural oil that brings out the warmth of the grain. The live edge is left intact, preserving the natural contour of the tree. No two Rivière tables are alike. Dimensions are approximate and vary with each slab.",
+    "description": "Live-edge reclaimed pine with hand-rubbed oil finish. Salvage-harvested from the North Maine Woods — each table is unique to the slab it came from.",
+    "details": "The Rivière is our signature coffee table — a single live-edge slab of reclaimed pine from the North Maine Woods, shaped by hand and finished with a natural oil that brings out the warmth of the grain. The live edge is left intact, preserving the natural contour of the tree. Because it's salvage timber, no two slabs are the same, and no two Rivière tables are alike. Dimensions are approximate and vary with each slab.",
     "dimensions": "48\" × 24\" × 18\"",
-    "images": ["/images/placeholder-1.svg", "/images/placeholder-2.svg", "/images/placeholder-3.svg"],
+    "images": [
+      "/images/product-photo-reclaimed-coffee-table-natural-finish-a-frame-legs-front-view.webp",
+      "/images/product-photo-reclaimed-coffee-table-natural-finish-a-frame-legs-top-angle.webp",
+      "/images/lifestyle-hero-rustic-coffee-table-dark-finish-styled-living-room.webp"
+    ],
     "featured": true,
-    "status": "available"
+    "status": "made-to-order"
   },
   {
     "slug": "foret-dining-table",
     "name": "Forêt Dining Table",
     "category": "dining-table",
     "price": 3200,
-    "description": "A commanding 8-foot dining table in solid red pine. Trestle base with through-tenon joinery.",
-    "details": "The Forêt is built for gathering. Eight feet of solid red pine on a trestle base with exposed through-tenon joinery — a construction method that's as strong as it is beautiful. The top is hand-planed and finished with a durable oil-wax blend that deepens with age. Seats 8 comfortably, 10 in good company.",
+    "description": "A commanding 8-foot dining table in solid reclaimed northern Maine pine. Trestle base with through-tenon joinery.",
+    "details": "The Forêt is built for gathering. Eight feet of solid reclaimed pine on a trestle base with exposed through-tenon joinery — a construction method that's as strong as it is beautiful. The timber is sourced from salvage and select-harvested woodlots in the North Maine Woods, managed by Desjardins Logging. The top is hand-planed and finished with a durable oil-wax blend that deepens with age. Seats 8 comfortably, 10 in good company.",
     "dimensions": "96\" × 42\" × 30\"",
-    "images": ["/images/placeholder-1.svg", "/images/placeholder-2.svg"],
+    "images": [
+      "/images/product-photo-reclaimed-live-edge-dining-table-natural-finish-8-chairs-full-view.webp",
+      "/images/product-photo-reclaimed-live-edge-dining-table-natural-finish-8-chairs-top-angle.webp"
+    ],
     "featured": true,
     "status": "made-to-order"
   },
   {
-    "slug": "berge-console",
-    "name": "Berge Console Table",
-    "category": "console",
+    "slug": "portage-bench",
+    "name": "Portage Bench",
+    "category": "bench",
     "price": 980,
-    "description": "Narrow-profile console in red pine with tapered legs. Perfect for entryways and hallways.",
-    "details": "The Berge is quiet and purposeful — a narrow console that fits where other tables don't. Tapered legs give it a lightness that belies its solid pine construction. The top is wide enough for a lamp, a stack of books, and a place to drop your keys. Hand-rubbed oil finish.",
-    "dimensions": "48\" × 14\" × 32\"",
-    "images": ["/images/placeholder-1.svg"],
+    "description": "Solid reclaimed-wood bench with mortise-and-tenon legs. At home at a dining table, an entryway, or the end of a bed.",
+    "details": "The Portage is named for the carry between lakes — a piece that works wherever it's needed. Solid reclaimed pine from the North Maine Woods, built with mortise-and-tenon joinery and finished with a hand-rubbed oil. Strong enough to stand on. Simple enough to live anywhere. Made to match the Forêt dining table or as a standalone piece.",
+    "dimensions": "60\" × 14\" × 18\"",
+    "images": [
+      "/images/lifestyle-hero-rustic-reclaimed-bench-woman-reading-by-fireplace.webp",
+      "/images/lifestyle-editorial-rustic-bench-grey-finish-woman-by-window.webp"
+    ],
     "featured": true,
-    "status": "available"
+    "status": "made-to-order"
   },
   {
-    "slug": "ruisseau-side-table",
-    "name": "Ruisseau Side Table",
-    "category": "side-table",
+    "slug": "ruisseau-end-table",
+    "name": "Ruisseau End Table",
+    "category": "end-table",
     "price": 650,
-    "description": "Compact side table with waterfall edge detail. Red pine with natural oil finish.",
-    "details": "The Ruisseau is a small table with a distinctive waterfall edge — the grain flows continuously from the top down one side, creating a seamless visual line. It's the kind of detail you notice on the second look. Hand-shaped and finished with natural pine oil.",
+    "description": "Compact end table with waterfall-edge detail. Reclaimed northern Maine pine with natural oil finish.",
+    "details": "The Ruisseau is a small table with a distinctive waterfall edge — the grain flows continuously from the top down one side, creating a seamless visual line. It's the kind of detail you notice on the second look. Hand-shaped from reclaimed pine sourced through Desjardins Logging's salvage operations in the North Maine Woods. Finished with natural pine oil.",
     "dimensions": "22\" × 22\" × 24\"",
-    "images": ["/images/placeholder-1.svg", "/images/placeholder-2.svg"],
+    "images": [
+      "/images/product-photo-reclaimed-bench-coffee-table-grey-finish-front-view.webp",
+      "/images/lifestyle-rustic-coffee-table-grey-finish-woman-seated-floor.webp"
+    ],
     "featured": false,
-    "status": "available"
+    "status": "made-to-order"
   },
   {
     "slug": "lac-coffee-table",
     "name": "Lac Coffee Table",
     "category": "coffee-table",
     "price": 1800,
-    "description": "Round coffee table with pedestal base. Turned from a single red pine log.",
-    "details": "The Lac is a statement piece — a round top turned from a single section of red pine log, mounted on a hand-turned pedestal base. The circular form highlights the concentric growth rings of the wood. Each piece is unique to the log it was born from. Finished with a hand-rubbed oil-wax blend.",
+    "description": "Round live-edge coffee table on a hand-turned pedestal base. Reclaimed pine from the North Maine Woods.",
+    "details": "The Lac is a statement piece — a round live-edge top of reclaimed pine, mounted on a hand-turned pedestal base. The circular form highlights the growth rings of the wood, telling the story of the specific tree it came from. Timber sourced from salvage harvests managed by Desjardins Logging in northern Maine. Each piece is unique to the log it was born from. Finished with a hand-rubbed oil-wax blend.",
     "dimensions": "36\" diameter × 18\"",
-    "images": ["/images/placeholder-1.svg", "/images/placeholder-2.svg", "/images/placeholder-3.svg"],
+    "images": [
+      "/images/product-photo-reclaimed-coffee-table-grey-finish-a-frame-legs-three-quarter.webp",
+      "/images/product-photo-reclaimed-coffee-table-grey-finish-low-side-angle.webp",
+      "/images/lifestyle-rustic-coffee-table-dark-finish-woman-with-coffee-floor.webp"
+    ],
     "featured": false,
     "status": "made-to-order"
   },
   {
-    "slug": "chene-desk",
+    "slug": "chantier-island",
+    "name": "Chantier Kitchen Island",
+    "category": "island",
+    "price": null,
+    "description": "Custom kitchen island with reclaimed-wood top and base. Sized and configured to your kitchen.",
+    "details": "The Chantier is built to your kitchen's exact dimensions. A thick reclaimed-pine top — live edge or straight-edged — over a base built from the same salvage timber. We work with you on sizing, storage configuration, overhang, and finish. All Pin Rouge islands are made to order. Contact us to start the conversation.",
+    "dimensions": "Custom",
+    "images": [
+      "/images/product-photo-reclaimed-live-edge-dining-table-natural-finish-live-edge-detail-chairs.webp"
+    ],
+    "featured": false,
+    "status": "made-to-order"
+  },
+  {
+    "slug": "bille-countertop",
+    "name": "Bille Countertop",
+    "category": "countertop",
+    "price": null,
+    "description": "Reclaimed-wood butcher-block and live-edge countertops for kitchens, bars, and wet bars. Cut to size.",
+    "details": "The Bille countertop is made from reclaimed northern Maine pine — salvage-harvested timber that would otherwise go to biomass. Available as traditional butcher-block or as a live-edge slab. We can accommodate standard countertop depths or custom sizes. Finished with a food-safe oil. Reach out with your dimensions and we'll discuss the best approach for your project.",
+    "dimensions": "Custom",
+    "images": [
+      "/images/product-photo-reclaimed-live-edge-dining-table-natural-finish-live-edge-grain-closeup.webp",
+      "/images/product-photo-reclaimed-live-edge-dining-table-natural-finish-surface-grain-detail.webp"
+    ],
+    "featured": false,
+    "status": "made-to-order"
+  },
+  {
+    "slug": "chene-writing-desk",
     "name": "Chêne Writing Desk",
     "category": "desk",
     "price": null,
-    "description": "Custom writing desk with drawers. Red pine with dovetail joinery throughout.",
-    "details": "The Chêne is our most personal piece — a writing desk built to your specifications. Dovetail joinery throughout, with drawers sized to your needs. The desktop is a single slab of red pine, book-matched for symmetry when possible. This is a fully custom commission — contact us to discuss dimensions, drawer configuration, and finish.",
+    "description": "Custom writing desk with drawers. Reclaimed northern Maine pine with dovetail joinery throughout.",
+    "details": "The Chêne is our most personal piece — a writing desk built to your specifications from reclaimed pine sourced through Desjardins Logging's salvage harvests in northern Maine. Dovetail joinery throughout, with drawers sized to your needs. The desktop is a single slab, book-matched for symmetry when possible. This is a fully custom commission — contact us to discuss dimensions, drawer configuration, and finish.",
     "dimensions": "Custom",
-    "images": ["/images/placeholder-1.svg"],
+    "images": [
+      "/images/lifestyle-work-from-home-rustic-live-edge-dining-table-woman-laptop.webp"
+    ],
     "featured": false,
     "status": "made-to-order"
   }

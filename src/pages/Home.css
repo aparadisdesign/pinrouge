@@ -1,11 +1,27 @@
 /* ── Hero ── */
 .hero {
-  background: linear-gradient(135deg, var(--charcoal) 0%, var(--bark) 100%);
+  position: relative;
+  background-image: url('/images/lifestyle-hero-rustic-reclaimed-bench-woman-with-dog-fireplace.webp');
+  background-size: cover;
+  background-position: center 35%;
   text-align: center;
-  padding: 120px var(--space-6) 80px;
+  padding: 160px var(--space-6) 120px;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 12, 8, 0.58);
 }
 
 .hero-content {
+  position: relative;
+  z-index: 1;
   max-width: 640px;
   margin: 0 auto;
 }
@@ -30,6 +46,122 @@
   max-width: 480px;
   margin: 0 auto;
   line-height: 1.7;
+}
+
+/* ── Hero CTA Row ── */
+.hero-cta-row {
+  display: flex;
+  gap: var(--space-4);
+  justify-content: center;
+  margin-top: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.btn-ghost {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid var(--ash);
+  color: var(--ash);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.btn-ghost:hover {
+  border-color: var(--parchment);
+  color: var(--parchment);
+}
+
+/* ── Heritage Strip ── */
+.heritage-strip {
+  background: var(--color-surface, #f4efe8);
+  border-bottom: 1px solid var(--color-border, #e8e2d9);
+}
+
+.heritage-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.heritage-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+}
+
+.heritage-value {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 2.5vw, 22px);
+  font-weight: 400;
+  color: var(--color-heading);
+}
+
+.heritage-label {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted, #8a7f74);
+}
+
+.heritage-divider {
+  width: 1px;
+  height: 36px;
+  background: var(--color-border, #e8e2d9);
+}
+
+/* ── Story Teaser ── */
+.story-teaser {
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border, #e8e2d9);
+}
+
+.story-teaser-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-20) var(--space-6);
+  text-align: center;
+}
+
+.story-teaser-heading {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 3.5vw, 32px);
+  font-weight: 300;
+  color: var(--color-heading);
+  margin-bottom: var(--space-6);
+}
+
+.story-teaser-body {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--color-text);
+  margin-bottom: var(--space-8);
+}
+
+.btn-secondary {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid var(--color-heading);
+  color: var(--color-heading);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-secondary:hover {
+  background: var(--color-heading);
+  color: var(--color-bg);
 }
 
 /* ── Featured Pieces ── */
@@ -59,11 +191,21 @@
 /* ── Responsive ── */
 @media (max-width: 768px) {
   .hero {
-    padding: 60px var(--space-6) 40px;
+    padding: 100px var(--space-6) 80px;
+    min-height: 480px;
+    background-position: center 25%;
   }
 
   .featured-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .heritage-divider {
+    display: none;
+  }
+
+  .heritage-inner {
+    gap: var(--space-6);
   }
 }
 

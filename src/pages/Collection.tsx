@@ -20,11 +20,20 @@ function Collection() {
   return (
     <>
       <Helmet>
-        <title>Collection — Pin Rouge</title>
+        <title>Collection — Pin Rouge | Reclaimed-Wood Furniture, Northern Maine</title>
+        <meta
+          name="description"
+          content="Browse Pin Rouge's made-to-order furniture: dining tables, coffee tables, end tables, benches, kitchen islands, and countertops — all crafted from reclaimed and salvage-harvested timber from the North Maine Woods."
+        />
       </Helmet>
 
       <div className="collection-container">
         <h1 className="collection-heading">Collection</h1>
+        <p className="collection-intro">
+          Every piece is made to order from reclaimed and salvage-harvested timber sourced
+          through Desjardins Logging in Soldier Pond, northern Maine. Custom sizing is
+          available on all pieces — contact us to discuss your project.
+        </p>
         <FilterBar
           categories={categories}
           active={activeFilter}

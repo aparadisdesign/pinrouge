@@ -15,7 +15,11 @@ function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact — Pin Rouge</title>
+        <title>Contact — Pin Rouge | Custom Reclaimed-Wood Furniture, Soldier Pond ME</title>
+        <meta
+          name="description"
+          content="Inquire about a custom piece or reclaimed lumber from Pin Rouge. Jim Desjardins Jr., Soldier Pond, Maine — near Fort Kent in the North Maine Woods."
+        />
       </Helmet>
 
       <div className="contact-container">
@@ -35,9 +39,9 @@ function Contact() {
 
           <aside className="contact-info-col">
             <div className="contact-info">
-              <p className="contact-info-name">Jim Desjardins</p>
-              <p className="contact-info-business">Pin Rouge</p>
-              <p className="contact-info-location">Maine</p>
+              <p className="contact-info-name">Jim Desjardins Jr.</p>
+              <p className="contact-info-business">Pin Rouge — Desjardins Logging</p>
+              <p className="contact-info-location">Soldier Pond, ME · Near Fort Kent</p>
 
               <ul className="contact-info-list">
                 <li>
@@ -50,7 +54,7 @@ function Contact() {
             </div>
 
             <div className="contact-info-image">
-              <img src="/images/placeholder-1.svg" alt="Pin Rouge workshop" />
+              <img src="/images/lifestyle-editorial-rustic-live-edge-dining-table-woman-with-coffee.webp" alt="Pin Rouge — reclaimed-wood furniture made in Soldier Pond, Maine" />
             </div>
           </aside>
         </div>

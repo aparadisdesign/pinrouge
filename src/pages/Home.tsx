@@ -11,10 +11,10 @@ function Home() {
   return (
     <>
       <Helmet>
-        <title>Pin Rouge — Custom Red Pine Furniture</title>
+        <title>Pin Rouge — Reclaimed-Wood Furniture from Northern Maine</title>
         <meta
           name="description"
-          content="Custom furniture crafted from red pine. Honest craft, quiet confidence. Based in Maine."
+          content="Custom furniture and rough-sawn lumber crafted from reclaimed timber harvested in the North Maine Woods. Dining tables, coffee tables, benches, live-edge slabs, and more — made to order in Soldier Pond, ME by Desjardins Logging."
         />
       </Helmet>
 
@@ -24,8 +24,37 @@ function Home() {
             Pin <em>Rouge</em>
           </h1>
           <p className="hero-tagline">
-            Custom furniture crafted from red pine. Honest craft, quiet confidence.
+            Custom furniture and reclaimed lumber from the North Maine Woods —
+            four generations of logging brought to life in the workshop.
           </p>
+          <div className="hero-cta-row">
+            <Link to="/collection" className="btn-brand">See the Collection</Link>
+            <Link to="/about" className="btn-ghost">Our Story</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="heritage-strip" aria-label="Key facts about Pin Rouge">
+        <div className="heritage-inner">
+          <div className="heritage-item">
+            <span className="heritage-value">4</span>
+            <span className="heritage-label">Generations of logging</span>
+          </div>
+          <div className="heritage-divider" aria-hidden="true" />
+          <div className="heritage-item">
+            <span className="heritage-value">Fort Kent, ME</span>
+            <span className="heritage-label">North Maine Woods</span>
+          </div>
+          <div className="heritage-divider" aria-hidden="true" />
+          <div className="heritage-item">
+            <span className="heritage-value">100%</span>
+            <span className="heritage-label">Reclaimed &amp; salvage timber</span>
+          </div>
+          <div className="heritage-divider" aria-hidden="true" />
+          <div className="heritage-item">
+            <span className="heritage-value">Made to Order</span>
+            <span className="heritage-label">Custom sizing available</span>
+          </div>
         </div>
       </section>
 
@@ -42,6 +71,25 @@ function Home() {
               View Full Collection
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="story-teaser">
+        <div className="story-teaser-inner">
+          <p className="section-label">The Story Behind the Wood</p>
+          <h2 className="story-teaser-heading">
+            Where the North Maine Woods Meet the Workshop
+          </h2>
+          <p className="story-teaser-body">
+            Just five miles south of Fort Kent on the Canadian border, the Desjardins family
+            has logged the North Maine Woods for four generations. When storms, insects, or
+            fire devastate a forest, most of that timber goes to waste — commercial mills
+            won't take salvage wood. Pin Rouge was founded to change that: turning reclaimed
+            and salvage-harvested timber into furniture and lumber worth keeping for a lifetime.
+          </p>
+          <Link to="/about" className="btn-secondary">
+            Read the Full Story
+          </Link>
         </div>
       </section>
     </>

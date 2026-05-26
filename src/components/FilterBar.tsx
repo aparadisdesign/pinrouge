@@ -9,9 +9,12 @@ interface FilterBarProps {
 const CATEGORY_LABELS: Record<string, string> = {
   'coffee-table': 'Coffee Tables',
   'dining-table': 'Dining Tables',
-  'console': 'Consoles',
-  'side-table': 'Side Tables',
+  'end-table': 'End Tables',
+  'bench': 'Benches',
+  'island': 'Islands',
+  'countertop': 'Countertops',
   'desk': 'Desks',
+  'console': 'Consoles',
 };
 
 function FilterBar({ categories, active, onChange }: FilterBarProps) {
